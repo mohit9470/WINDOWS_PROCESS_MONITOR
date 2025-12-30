@@ -1,0 +1,6 @@
+{
+  "winword.exe": ["cmd.exe", "powershell.exe"],
+  "excel.exe": ["cmd.exe", "powershell.exe"],
+  "outlook.exe": ["powershell.exe"],
+  "chrome.exe": ["cmd.exe"]
+}

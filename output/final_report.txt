@@ -1,0 +1,31 @@
+Windows Service & Process Monitoring Report
+==================================================
+Generated: 2025-12-30 20:50:56.407139
+
+Total Findings: 23
+High Severity: 1
+Medium Severity: 22
+
+{'type': 'Suspicious Execution Path', 'process': 'claude.exe', 'path': 'C:\\Users\\mohit\\AppData\\Local\\AnthropicClaude\\app-1.0.2339\\claude.exe', 'pid': 2084, 'severity': 'Medium'}
+{'type': 'Suspicious Execution Path', 'process': 'Code.exe', 'path': 'C:\\Users\\mohit\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe', 'pid': 4132, 'severity': 'Medium'}
+{'type': 'Suspicious Execution Path', 'process': 'Code.exe', 'path': 'C:\\Users\\mohit\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe', 'pid': 5688, 'severity': 'Medium'}
+{'type': 'Suspicious Execution Path', 'process': 'WsNativePushService.exe', 'path': 'C:\\Users\\mohit\\AppData\\Local\\Wondershare\\Wondershare NativePush\\WsNativePushService.exe', 'pid': 6172, 'severity': 'Medium'}
+{'type': 'Suspicious Execution Path', 'process': 'Code.exe', 'path': 'C:\\Users\\mohit\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe', 'pid': 10140, 'severity': 'Medium'}
+{'type': 'Suspicious Execution Path', 'process': 'claude.exe', 'path': 'C:\\Users\\mohit\\AppData\\Local\\AnthropicClaude\\app-1.0.2339\\claude.exe', 'pid': 11616, 'severity': 'Medium'}
+{'type': 'Suspicious Execution Path', 'process': 'Code.exe', 'path': 'C:\\Users\\mohit\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe', 'pid': 13068, 'severity': 'Medium'}
+{'type': 'Suspicious Execution Path', 'process': 'OneDrive.exe', 'path': 'C:\\Users\\mohit\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe', 'pid': 14584, 'severity': 'Medium'}
+{'type': 'Suspicious Execution Path', 'process': 'claude.exe', 'path': 'C:\\Users\\mohit\\AppData\\Local\\AnthropicClaude\\app-1.0.2339\\claude.exe', 'pid': 15564, 'severity': 'Medium'}
+{'type': 'Suspicious Execution Path', 'process': 'Code.exe', 'path': 'C:\\Users\\mohit\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe', 'pid': 15612, 'severity': 'Medium'}
+{'type': 'Suspicious Execution Path', 'process': 'claude.exe', 'path': 'C:\\Users\\mohit\\AppData\\Local\\AnthropicClaude\\app-1.0.2339\\claude.exe', 'pid': 15656, 'severity': 'Medium'}
+{'type': 'Suspicious Execution Path', 'process': 'claude.exe', 'path': 'C:\\Users\\mohit\\AppData\\Local\\AnthropicClaude\\app-1.0.2339\\claude.exe', 'pid': 15872, 'severity': 'Medium'}
+{'type': 'Suspicious Execution Path', 'process': 'Code.exe', 'path': 'C:\\Users\\mohit\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe', 'pid': 17620, 'severity': 'Medium'}
+{'type': 'Suspicious Execution Path', 'process': 'Code.exe', 'path': 'C:\\Users\\mohit\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe', 'pid': 17964, 'severity': 'Medium'}
+{'type': 'Suspicious Execution Path', 'process': 'claude.exe', 'path': 'C:\\Users\\mohit\\AppData\\Local\\AnthropicClaude\\app-1.0.2339\\claude.exe', 'pid': 18076, 'severity': 'Medium'}
+{'type': 'Suspicious Execution Path', 'process': 'Code.exe', 'path': 'C:\\Users\\mohit\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe', 'pid': 18268, 'severity': 'Medium'}
+{'type': 'Suspicious Execution Path', 'process': 'Code.exe', 'path': 'C:\\Users\\mohit\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe', 'pid': 18596, 'severity': 'Medium'}
+{'type': 'Suspicious Execution Path', 'process': 'Code.exe', 'path': 'C:\\Users\\mohit\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe', 'pid': 18664, 'severity': 'Medium'}
+{'type': 'Suspicious Execution Path', 'process': 'Code.exe', 'path': 'C:\\Users\\mohit\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe', 'pid': 19904, 'severity': 'Medium'}
+{'type': 'Suspicious Execution Path', 'process': 'claude.exe', 'path': 'C:\\Users\\mohit\\AppData\\Local\\AnthropicClaude\\app-1.0.2339\\claude.exe', 'pid': 20156, 'severity': 'Medium'}
+{'type': 'Suspicious Execution Path', 'process': 'Code.exe', 'path': 'C:\\Users\\mohit\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe', 'pid': 20584, 'severity': 'Medium'}
+{'type': 'Suspicious Execution Path', 'process': 'WsToastNotification.exe', 'path': 'C:\\Users\\mohit\\AppData\\Local\\Wondershare\\Wondershare NativePush\\WsToastNotification.exe', 'pid': 21392, 'severity': 'Medium'}
+{'type': 'Suspicious Service Path', 'service': 'NativePushService', 'path': '"C:\\Users\\mohit\\AppData\\Local\\Wondershare\\Wondershare NativePush\\WsNativePushService.exe"', 'severity': 'High'}
